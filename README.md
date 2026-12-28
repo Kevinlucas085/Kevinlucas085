@@ -22,3 +22,4 @@
     <img alt="github-snake" src="https://raw.githubusercontent.com/Kevinlucas085/Kevinlucas085/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=3B82F6&height=100&section=footer"/>
