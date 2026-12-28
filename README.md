@@ -1,5 +1,5 @@
 <!-- Banner de Topo -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:3B82F6&height=180&section=header&text=Kevin%20Lucas&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20em%20evolu%C3%A7%C3%A3o%20%7C%20Solu%C3%A7%C3%B5es%20Web%20Pr%C3%A1ticas&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=200&section=header&text=Kevin%20Lucas&fontSize=52&fontColor=FFFFFF&fontAlignY=35&desc=Desenvolvedor%20em%20evolu%C3%A7%C3%A3o%20%7C%20Solu%C3%A7%C3%B5es%20Web%20Pr%C3%A1ticas&descAlignY=56&descSize=19"/>
 
 <br/>
 
@@ -13,23 +13,13 @@
 
 <br/>
 
-<!-- Tecnologias e Ferramentas -->
+<!-- Tecnologias -->
 <div align="center">
-  <h3>🛠️ Tecnologias & Ferramentas</h3>
+  <h3>🛠️ Tecnologias</h3>
   <br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,python,supabase,git,vscode" alt="Tecnologias e Ferramentas" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,python" alt="HTML, CSS, JavaScript e Python" />
   </a>
-</div>
-
-<br/><br/>
-
-<!-- Estatísticas do GitHub -->
-<div align="center">
-  <h3>📊 Estatísticas</h3>
-  <br/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kevinlucas085&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Estatísticas de Kevinlucas085" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kevinlucas085&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Linguagens mais usadas" />
 </div>
 
 <br/><br/>
@@ -47,4 +37,4 @@
 <br/>
 
 <!-- Rodapé -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:3B82F6&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer"/>
