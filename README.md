@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Kevin!+%F0%9F%91%8B;Desenvolvedor+em+evolu%C3%A7%C3%A3o+%F0%9F%9A%80;Criando+solu%C3%A7%C3%B5es+web+pr%C3%A1ticas" alt="Typing SVG" />
+  <h1>Olá, eu sou o Kevin! 👋</h1>
+  <p>Desenvolvedor em evolução | Focado em criar interfaces e soluções web práticas.</p>
 </div>
 
 <br/>
