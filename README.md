@@ -1,6 +1,5 @@
 <!-- Banner compacto -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=120&section=header&text=Kevin%20Lucas&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20em%20evolu%C3%A7%C3%A3o%20%7C%20Solu%C3%A7%C3%B5es%20Web%20Pr%C3%A1ticas&descAlignY=65&descSize=14"/>
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=120&section=header&text=Kevin%20Lucas&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20em%20evolu%C3%A7%C3%A3o%20%7C%20Solu%C3%A7%C3%B5es%20Web%20Pr%C3%A1ticas&descAlignY=65&descSize=14"/>
 <div align="center">
   <p>Construindo projetos práticos, sistemas de controle e interfaces web funcionais.</p>
 
