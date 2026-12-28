@@ -13,13 +13,25 @@
 
 <br/>
 
-<!-- Tecnologias -->
+<!-- Tecnologias e Ferramentas -->
 <div align="center">
-  <h3>🛠️ Tecnologias</h3>
+  <h3>🛠️ Tecnologias & Ferramentas</h3>
   <br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,python" alt="HTML, CSS, JavaScript e Python" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,python,supabase,git,vscode" alt="HTML, CSS, JavaScript, Python, Supabase, Git e VS Code" />
   </a>
+</div>
+
+<br/><br/>
+
+<!-- Mini Dashboard de Estatísticas -->
+<div align="center">
+  <h3>📊 Estatísticas</h3>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Kevinlucas085&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Kevinlucas085" />
+  <br/><br/>
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Kevinlucas085&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Estatísticas de Kevinlucas085" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Kevinlucas085&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas" />
 </div>
 
 <br/><br/>
